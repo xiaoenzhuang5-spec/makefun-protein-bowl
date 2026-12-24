@@ -20,5 +20,6 @@ def main() -> None:
         f.write(RECIPE)
 
 
+# Write the one-line recipe to /output/entry.txt.
 if __name__ == "__main__":
     main()
