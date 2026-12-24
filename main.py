@@ -6,6 +6,11 @@ Writes one plain-text recipe line (under 180 characters) to
 
 import os
 
+# One bowl, no cooking: the recipe below is the whole entry.
+# Greek yogurt and peanut butter carry the protein, oats give it
+# body, and the toppings keep every spoonful interesting.
+# The text stays under the contest's 180-character limit.
+
 RECIPE = (
     "Stir 250g Greek yogurt, 2 tbsp peanut butter, 3 tbsp oats and "
     "honey; top with banana slices, crushed peanuts and cinnamon. "
