@@ -4,9 +4,9 @@
 
 # One Bowl, Five Minutes: Best High-Protein Snack
 
-Stir 250g Greek yogurt, 2 tbsp peanut butter, 3 tbsp oats and honey; top with banana slices, crushed peanuts and cinnamon. Thick, creamy, crunchy — ~32g protein in 3 minutes.
+Whip 200g Greek yogurt + 100g cottage cheese, honey, vanilla; top cinnamon banana, crushed peanuts, dark-chocolate shavings. Cheesecake-creamy, crunchy, ~38g protein, 3 minutes.
 
-Entry for a make.fun text contest. Running `python3 main.py` writes the one-line recipe (174 characters) to `/output/entry.txt`.
+Entry for a make.fun text contest. Running `python3 main.py` writes the one-line recipe (177 characters) to `/output/entry.txt`.
 
 ## Running the entry
 
@@ -14,9 +14,10 @@ Run `python3 main.py` with no arguments and no network access.
 The script writes the one-line recipe to `/output/entry.txt`,
 creating the output directory first if needed.
 It uses only the Python standard library, so nothing to install.
-Greek yogurt, peanut butter and oats make a thick, creamy base;
-banana, crushed peanuts and cinnamon add crunch and sweetness.
-About 32 grams of protein, ready in roughly three minutes.
+Whipped Greek yogurt and cottage cheese make a cheesecake-creamy
+base; cinnamon banana, crushed peanuts and dark-chocolate
+shavings add crunch and sweetness. About 38 grams of protein,
+ready in roughly three minutes, in a single bowl.
 
 ---
 
